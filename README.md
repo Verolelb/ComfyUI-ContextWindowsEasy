@@ -1,5 +1,7 @@
 # MiniMax H3 Auto Context — faire des vidéos longues dans ComfyUI
 
+🇫🇷 Français · 🇬🇧 [English](README.en.md)
+
 **En une phrase :** ce pack ajoute à ComfyUI des nodes qui fabriquent des vidéos
 **MiniMax H3** de 20, 30 ou 60 secondes en ne te demandant que deux choses :
 **combien de secondes** et **en combien de plans**.
@@ -489,6 +491,7 @@ nombre de fenêtres **et** un prompt distinct par fenêtre.
 __init__.py            enregistrement des nodes
 nodes.py               les trois nodes et le calcul des fenêtres
 README.md              ce fichier
+README.en.md           version anglaise
 prompts/
   MODE_EMPLOI_FR.md                    mode d'emploi détaillé
   SYSTEM_PROMPT_BONSAI_FR.md           prompt système LLM (T2VA / FL2VA)
