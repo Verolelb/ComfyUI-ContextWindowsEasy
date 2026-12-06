@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.log
+.cloud-attachments/
+.freebuff/
+.DS_Store
+Thumbs.db
